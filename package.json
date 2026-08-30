@@ -1,0 +1,10 @@
+{
+  "name": "customer-service-knowledge-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "官網客服知識頁：由 content/ 內容與 design/ 版型規範產生靜態頁面",
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}
