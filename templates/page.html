@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{PAGE_TITLE}} | {{SITE_NAME}}</title>
+<link rel="stylesheet" href="{{ASSET_PREFIX}}style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-name" href="{{ASSET_PREFIX}}index.html">{{SITE_NAME}}</a>
+    <nav class="breadcrumb">{{BREADCRUMB}}</nav>
+  </div>
+</header>
+
+<div class="container layout">
+  <aside class="sidebar">
+    {{SIDEBAR}}
+  </aside>
+  <main class="content">
+    {{MAIN}}
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>如需進一步協助，請見「<a href="{{ASSET_PREFIX}}contact/contact-us.html">聯絡我們</a>」。</p>
+    <p class="muted">&copy; {{YEAR}} {{SITE_NAME}}</p>
+  </div>
+</footer>
+</body>
+</html>

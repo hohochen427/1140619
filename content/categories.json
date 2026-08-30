@@ -1,0 +1,7 @@
+[
+  { "slug": "account", "name": "帳戶與登入", "order": 1 },
+  { "slug": "orders", "name": "訂單與物流", "order": 2 },
+  { "slug": "payment", "name": "付款與退款", "order": 3 },
+  { "slug": "privacy", "name": "隱私與資料安全", "order": 4 },
+  { "slug": "contact", "name": "聯絡我們", "order": 5 }
+]
